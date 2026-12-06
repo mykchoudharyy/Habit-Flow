@@ -1,5 +1,11 @@
 # Habit-Flow
 
+## Live Demo
+
+- **Frontend (Vercel):** https://habit-flow-2yng.vercel.app
+- **Backend API (Render):** https://habit-flow-tpm4.onrender.com
+
+
 A full-stack habit tracking and daily consistency workspace built with React, Node.js, Express, and MongoDB. Users can create and manage habits, track daily streaks and completion status, review weekly and monthly insights, and manage comeback and pinned habits.
 
 ## Why This Project
