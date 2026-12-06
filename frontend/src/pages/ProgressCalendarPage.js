@@ -53,10 +53,10 @@ const ProgressCalendarPage = () => {
     <div className="container">
       <div className="welcome-card" style={{ marginTop: 0 }}>
         <div>
-          <h2>📅 Your Progress</h2>
+          <h2> Your Progress</h2>
           <p>Track your habit completion across the month.</p>
         </div>
-        <div className="welcome-badge">🔥 Best: {overallMaxStreak} days</div>
+        <div className="welcome-badge"> Best: {overallMaxStreak} days</div>
       </div>
 
       {/* Stats for selected day */}
@@ -111,7 +111,7 @@ const ProgressCalendarPage = () => {
                   background: h.isCompletedOnSelectedDay ? 'var(--green)' : 'var(--border)',
                   color: h.isCompletedOnSelectedDay ? 'white' : 'var(--text-muted)',
                 }}>
-                  {h.isCompletedOnSelectedDay ? '✓ Done' : 'Missed'}
+                  {h.isCompletedOnSelectedDay ? ' Done' : 'Missed'}
                 </span>
               </div>
             ))}

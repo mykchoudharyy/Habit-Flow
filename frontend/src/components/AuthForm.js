@@ -45,7 +45,7 @@ const AuthForm = ({ type, onLogin }) => {
           <TickLogo />
           <span className="auth-logo-text">HabitFlow</span>
         </div>
-        <h2>{isLogin ? 'Welcome back 👋' : 'Get started '}</h2>
+        <h2>{isLogin ? 'Welcome back ' : 'Get started '}</h2>
         <p className="auth-subtitle">
           {isLogin ? 'Sign in to continue your streak.' : 'Start building better habits today.'}
         </p>
@@ -67,7 +67,7 @@ const AuthForm = ({ type, onLogin }) => {
                 position: 'absolute', right: '10px', top: '50%', transform: 'translateY(-50%)',
                 background: 'none', border: 'none', cursor: 'pointer', color: 'var(--ink-4)', fontSize: '0.95rem', padding: 0
               }}>
-                {showPassword ? '🙈' : '👁️'}
+                {showPassword ? '' : ''}
               </button>
             </div>
           </div>

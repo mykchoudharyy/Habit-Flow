@@ -1,156 +1,49 @@
-# HabitFlow — Daily Habit Tracker
+# Habit-Flow
 
-A full-stack daily habit tracking web application built with the MERN stack. Users can register, log in, create habits, mark them complete every day, and track their streaks over time.
+A full-stack habit tracking and daily consistency workspace built with React, Node.js, Express, and MongoDB. Users can create and manage habits, track daily streaks and completion status, review weekly and monthly insights, and manage comeback and pinned habits.
 
----
+## Why This Project
 
-## Live Demo
-[HabitFlow](https://habit-flow-chi-ecru.vercel.app/)
-> Run locally — see setup instructions below.
-
----
+Building consistent daily habits is straightforward in theory, yet users often lose momentum when tracking feels scattered or lacks clear progress visibility. This application brings daily habit tracking, streak monitoring, comeback planning, and analytics together in a single workspace.
 
 ## Features
 
-- 🔐 User registration and login with JWT authentication
-- ➕ Add habits with name and time of day
-- ✅ Mark habits complete / undo completion per day
-- 🔥 Streak tracking for each habit
-- 📅 Monthly progress calendar with completion indicators
-- 👤 Profile page with total habits, current streak and best streak
-- 👋 Personalized greeting based on logged-in user and time of day
-- 🌍 Timezone-aware date handling
-- 📱 Responsive design for all screen sizes
-
----
+- Habit Management: Create, edit, pin, and organize daily or recurring habits
+- Progress and Streak Tracking: Log completions, monitor active streaks, and review weekly and monthly insights
+- Comeback and Pin Manager: Recover missed routines and keep high-priority habits accessible
+- Full-Stack Persistence: REST APIs backed by Node.js, Express, and MongoDB
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Frontend | React.js, React Router, Lucide React |
+| Layer | Tools |
+| --- | --- |
+| Frontend | React.js, JavaScript, CSS |
 | Backend | Node.js, Express.js |
-| Database | MongoDB, Mongoose |
-| Authentication | JWT (JSON Web Tokens) |
-| Styling | CSS3, Plus Jakarta Sans |
-| Language | JavaScript (ES6+), HTML5 |
-
----
+| Database | MongoDB |
 
 ## Project Structure
 
-```
-Daily-Habit-Tracker/
-├── backend/
-│   ├── config/
-│   │   └── db.js
-│   ├── controllers/
-│   │   ├── authController.js
-│   │   └── habitController.js
-│   ├── middleware/
-│   │   └── authMiddleware.js
-│   ├── models/
-│   │   ├── User.js
-│   │   └── Habit.js
-│   ├── routes/
-│   │   ├── authRoutes.js
-│   │   └── habitRoutes.js
-│   ├── .env
-│   └── server.js
-└── frontend/
-    ├── public/
-    └── src/
-        ├── api/
-        │   └── index.js
-        ├── components/
-        │   ├── AuthForm.js
-        │   ├── HabitCard.js
-        │   ├── HabitList.js
-        │   ├── MonthlyCalendar.js
-        │   └── Navbar.js
-        ├── pages/
-        │   ├── DashboardPage.js
-        │   ├── LoginPage.js
-        │   ├── ProfilePage.js
-        │   ├── ProgressCalendarPage.js
-        │   └── RegisterPage.js
-        ├── App.js
-        └── index.css
-```
-
----
+Habit-Flow/
+  backend/   - Express server, routes, controllers, models, and config
+  frontend/  - React client application, components, and styles
+  README.md
 
 ## Getting Started
 
-### Prerequisites
+1. Clone the repository:
+   git clone https://github.com/mykchoudharyy/Habit-Flow.git
+   cd Habit-Flow
 
-- Node.js installed
-- MongoDB Compass or MongoDB Atlas account
+2. Install and start backend:
+   cd backend
+   npm install
+   npm start
 
-### 1. Clone the repository
+3. Install and start frontend:
+   cd frontend
+   npm install
+   npm start
 
-```bash
-git clone https://github.com/your-username/daily-habit-tracker.git
-cd daily-habit-tracker
-```
+## Author
 
-### 2. Setup Backend
-
-```bash
-cd backend
-npm install
-```
-
-Create a `.env` file inside the `backend` folder:
-
-```env
-MONGO_URI=mongodb://localhost:27017/habittracker
-JWT_SECRET=your_secret_key_here
-PORT=5000
-```
-
-Start the backend server:
-
-```bash
-npm run dev
-```
-
-### 3. Setup Frontend
-
-Open a new terminal:
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
-The app will open at **http://localhost:3000**
-
----
-
-## Environment Variables
-
-| Variable | Description |
-|---|---|
-| `MONGO_URI` | Your MongoDB connection string |
-| `JWT_SECRET` | A long random secret string for signing tokens |
-| `PORT` | Backend port (default: 5000) |
-
----
-
-## Pages
-
-| Page | Description |
-|---|---|
-| Dashboard | View and manage all habits, mark complete |
-| Progress | Monthly calendar with completion history |
-| Profile | User stats — total habits, streaks |
-| Login | JWT-based secure login |
-| Register | Create a new account |
-
----
-
-## License
-
-This project is for educational purposes.
+Mayank Choudhary

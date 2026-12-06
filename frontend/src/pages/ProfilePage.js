@@ -72,7 +72,7 @@ const ProfilePage = () => {
       {/* Profile header card */}
       <div className="welcome-card" style={{ marginTop: 0 }}>
         <div>
-          <h2>👤 {user.username}</h2>
+          <h2> {user.username}</h2>
           <p>Here's your habit overview and stats.</p>
         </div>
         <div className="welcome-badge">Member</div>
@@ -85,7 +85,7 @@ const ProfilePage = () => {
           <div className="stat-label">Total Habits</div>
         </div>
         <div className="stat-card">
-          <div className="stat-number">🔥 {currentStreak}</div>
+          <div className="stat-number"> {currentStreak}</div>
           <div className="stat-label">Current Streak</div>
         </div>
         <div className="stat-card">
