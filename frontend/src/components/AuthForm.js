@@ -32,8 +32,8 @@ const AuthForm = ({ type, onLogin }) => {
       } else {
         setMessage(data.message || 'Something went wrong.'); setMessageType('error');
       }
-    } catch {
-      setMessage('Network error. Please try again.'); setMessageType('error');
+    } catch (err) {
+      setMessage(err?.message || 'Network error. Please try again.'); setMessageType('error');
     }
     setLoading(false);
   };
